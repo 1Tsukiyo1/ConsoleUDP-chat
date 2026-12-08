@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ConsoleUDP-chat/ConsoleUDP-chat.csproj" />
+</Solution>
